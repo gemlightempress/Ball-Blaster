@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Terms of Service | Ball Blaster</title>
+<link rel="stylesheet" href="legal-pages.css" />
+<link rel="icon" href="assets/icon-512.png" type="image/png" />
+</head>
+<body>
+  <header>
+    <a class="back" href="index.html" aria-label="Back to game">&larr;</a>
+    <img class="app-icon" src="assets/icon-512.png" alt="" />
+    <h1>Terms of Service</h1>
+  </header>
+  <main>
+    <p class="updated">Last updated: 2026</p>
+
+    <p>By playing Ball Blaster you agree to use it for personal,
+    non-commercial entertainment.</p>
+
+    <p>The game is provided "as is," without warranty of any kind.
+    Gemlight Empress is not liable for any damages arising from use of
+    the game.</p>
+
+    <p>Level layouts, worlds, and content are generated and delivered
+    as part of the game and may be updated, rebalanced, or expanded
+    over time.</p>
+
+    <p>These terms may be updated from time to time. Continuing to play
+    after a change means you accept the updated terms.</p>
+
+    <p>Contact for legal questions: <a href="mailto:support@gemlightempress.com">support@gemlightempress.com</a>
+    or visit <a href="https://www.gemlightempress.com" target="_blank" rel="noopener">www.gemlightempress.com</a></p>
+  </main>
+  <footer>Ball Blaster — By Gemlight Empress — The Crown of Adventures</footer>
+  <script>
+    // Shown inside the game's own in-app modal (an iframe) — that
+    // modal already has its own compact header with the title and a
+    // close button, so this page's own header would just duplicate it.
+    if (window.self !== window.parent) {
+      document.querySelector('header').style.display = 'none';
+      document.querySelector('main').style.paddingTop = '20px';
+    }
+  </script>
+</body>
+</html>

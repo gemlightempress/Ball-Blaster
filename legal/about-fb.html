@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>About — Ball Blaster</title>
+<meta name="description" content="Ball Blaster, a bubble shooter by Gemlight Empress.">
+<link rel="icon" href="app-icon-fb.webp">
+<link rel="stylesheet" href="style-fb.css">
+<script>
+  /* Inside the game's page viewer: hide the site header/footer and show
+     the Home button. The game opens these pages with ?inapp=1, which is
+     the only thing this checks — the page never looks at or talks to
+     whatever is around it. */
+  if (/[?&]inapp=1/.test(window.location.search)) document.documentElement.classList.add('embedded');
+</script>
+</head>
+<body>
+
+<!-- The game attaches this button's click handler itself; the page
+     holds no handler of its own and sends no messages anywhere. -->
+<button class="home-fab" id="homeFab" aria-label="Home"></button>
+
+<div class="top">
+  <div class="wrap">
+    <header class="site">
+      <a href="index-fb.html" class="brand">
+        <img class="brand-mark" src="app-icon-fb.webp" alt="Ball Blaster icon">
+        <span class="brand-name">Ball Blaster</span>
+      </a>
+      <nav class="site" aria-label="Legal pages">
+      <a href="about-fb.html" class="current" aria-current="page">About</a>
+      <a href="privacy-fb.html">Privacy Policy</a>
+      <a href="support-fb.html">Help &amp; Support</a>
+      <a href="terms-fb.html">Terms of Service</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="eyebrow"><span class="tile"></span> About</div>
+      <h1>Ball Blaster</h1>
+      <p class="lede">Aim, match and blast your way through ten worlds of bubble puzzles.</p>
+      <p class="meta">Last updated: November 2026</p>
+    </section>
+  </div>
+</div>
+
+<main class="content">
+  <div class="wrap">
+
+    <h2>About the Game</h2>
+    <p>Welcome to Ball Blaster, a bubble shooter: aim the cannon, match three or more balls of the same colour, and bring whole clusters crashing down. Clear every ball to finish a level, and work through 10,000 levels across ten themed worlds — Tropical, Enchanted, Desert Kingdom, Underwater, Gem, Fantasy, Snow, Pirate, Space and Future.</p>
+
+    <div class="section-divider"><span></span><span></span><span></span></div>
+
+    <h2>Studio</h2>
+    <p>Gemlight Empress is built on the belief that games are more than entertainment — they are worlds waiting to be discovered. We create original experiences with artistic vision, technical excellence, and a commitment to quality in every detail.</p>
+
+    <h2>What's Inside</h2>
+    <ul>
+      <li><strong>Four boosters</strong> &mdash; Bomb clears two rings, Rainbow takes the colour it hits and drops that whole group, Lightning opens linked cages, Cosmic opens every cage. Each is a free shot.</li>
+      <li><strong>Golden Orbs</strong> &mdash; earned by playing, spent on boosters and Unlimited Lives.</li>
+      <li><strong>Daily Rewards and a Lucky Spin</strong> &mdash; something free every day you play.</li>
+      <li><strong>Achievements</strong> across every world and play style.</li>
+      <li><strong>Progress follows your Facebook account</strong>, on any device you play on.</li>
+    </ul>
+
+    <h2>Contact</h2>
+    <div class="contact-card">
+      <div class="tile-row"><span style="background:var(--coral)"></span><span style="background:var(--gold)"></span><span style="background:var(--mint)"></span></div>
+      <div>
+        <p>Support: support@gemlightempress.com</p>
+        <p>Website: https://gemlightempress.org/</p>
+      </div>
+    </div>
+
+  </div>
+</main>
+
+<footer class="site">
+  <div class="wrap footer-inner">
+    <div class="foot-brand"><img src="app-icon-fb.webp" alt=""><span>&copy; 2026 Gemlight Empress. All rights reserved.</span></div>
+    <nav class="foot-links" aria-label="Footer">
+      <a href="about-fb.html">About</a>
+      <a href="privacy-fb.html">Privacy Policy</a>
+      <a href="support-fb.html">Help &amp; Support</a>
+      <a href="terms-fb.html">Terms of Service</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>
